@@ -8,4 +8,4 @@ Here we try to provide you with information you need to use IPO.
 
 * [data sets] (https://github.com/glibiseller/IPO/wiki/IPO-DataSets) from the original BMC Bioinformatics paper 
 
-* benchmark and timing information from the BMC Bioinformatics paper 
+* [benchmarks] (https://github.com/glibiseller/IPO/wiki/IPO-Benchmarks) and timing information from the BMC Bioinformatics paper 
