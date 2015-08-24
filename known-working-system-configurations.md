@@ -2,7 +2,7 @@ The following configurations are tested and should work. If only one bit-version
 
 
 **Windows XP:**
-* R 3.0.3, Rtools31.exe, latest IPO
+* R 3.0.3 (32 bit), Rtools31.exe, latest IPO
 
 
 **Windows 7:**
