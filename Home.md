@@ -6,6 +6,6 @@ Here we try to provide you with information you need to use IPO.
 
 * known working system-configurations can be found [here] (https://github.com/glibiseller/IPO/wiki/known-working-system-configurations).
 
-* data sets from the original BMC Bioinformatics paper 
+* [data sets] (https://github.com/glibiseller/IPO/wiki/IPO-DataSets) from the original BMC Bioinformatics paper 
 
 * benchmark and timing information from the BMC Bioinformatics paper 
