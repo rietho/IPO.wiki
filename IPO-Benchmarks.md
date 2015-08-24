@@ -1,7 +1,7 @@
 The following times were reported in  the original IPO paper for the [data sets] (https://github.com/glibiseller/IPO/wiki/IPO-DataSets) from the papers supplement.
 
 
-Details|Metabolite fingerprinting 	|Lipidomics 	|Central carbon metabolism
+Details|	 Metabolite fingerprinting 	|Lipidomics 	|Central carbon metabolism
 ---|:---:|:---:			
 training set 			|12 		|4 			|6
 test set 			|11 		|4 			|6
