@@ -1,15 +1,17 @@
-The following times were reported in  the original IPO paper.
+The following times were reported in  the original IPO paper for the data sets from the papers supplement.
+
 
 Metabolite fingerprinting 	|Lipidomics 	|Central carbon metabolism
---- |:---:|:---:			
-training set: 			|12 		|4 			|6
-test set: 			|11 		|4 			|6
+---|:---:|:---:			
+training set 			|12 		|4 			|6
+test set 			|11 		|4 			|6
 DoEs peakpicking 		|4 		|3 			|2
 DoEs retcor + grouping 		|5 		|5 			|4
 time for peakpicking opt	|3.8 h 		|1.5 h 			|0.9 h
 time for retcor + grouping opt 	|0.8 h 		|0.7 h 			|0.6 h
 overall time 			|4.6 h 		|2.2 h 			|1.5 h
 
-Original paper computer specs:
+Original paper computer specs
 Intel(R) Core™ i5 CPU 760 @ 2.80GHz system with 4 GB RAM running Windows 7 32 Bit with R (v3.1.1)
+
 ----
