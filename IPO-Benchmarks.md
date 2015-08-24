@@ -2,7 +2,7 @@ The following times were reported in  the original IPO paper for the [data sets]
 
 
 Details|	 Metabolite fingerprinting 	|Lipidomics 	|Central carbon metabolism
----|:---:|:---:			
+---|:---:|:---:|:---:		
 training set 			|12 		|4 			|6
 test set 			|11 		|4 			|6
 DoEs peakpicking 		|4 		|3 			|2
