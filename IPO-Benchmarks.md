@@ -3,10 +3,10 @@ The following times were reported in  the original IPO paper for the [data sets]
 
 Details|	 Metabolite fingerprinting 	|Lipidomics 	|Central carbon metabolism
 ---|:---:|:---:|:---:		
-training set 			|12 		|4 			|6
-test set 			|11 		|4 			|6
-DoEs peakpicking 		|4 		|3 			|2
-DoEs retcor + grouping 		|5 		|5 			|4
+training set (n)		|12 		|4 			|6
+test set (n) 			|11 		|4 			|6
+DoEs peakpicking (n) 		|4 		|3 			|2
+DoEs retcor + grouping (n) 		|5 		|5 			|4
 time for peakpicking opt	|3.8 h 		|1.5 h 			|0.9 h
 time for retcor + grouping opt 	|0.8 h 		|0.7 h 			|0.6 h
 overall time 			|4.6 h 		|2.2 h 			|1.5 h
