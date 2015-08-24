@@ -17,3 +17,16 @@ Intel(R) Core™ i5 CPU 760 @ 2.80GHz system with 4 GB RAM running Windows 7 32 
 Source (Supplement data sets 1,2,3): BMC Bioinformatics 2015, 16:118 doi:10.1186/s12859-015-0562-8 http://www.biomedcentral.com/1471-2105/16/118
 
 ----
+
+```
+		Metabolite fingerprinting 	Lipidomics 	Central carbon metabolism
+			
+training set: 			12 		4 			6
+test set: 			11 		4 			6
+DoEs peakpicking 		4 		3 			2
+DoEs retcor + grouping 		5 		5 			4
+time for peakpicking opt	3.8 h 		1.5 h 			0.9 h
+time for retcor + grouping opt 	0.8 h 		0.7 h 			0.6 h
+overall time 			4.6 h 		2.2 h 			1.5 h
+
+```
