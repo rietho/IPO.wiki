@@ -13,6 +13,7 @@ overall time 			|4.6 h 		|2.2 h 			|1.5 h
 
 Original paper computer specs:  
 Intel(R) Core™ i5 CPU 760 @ 2.80GHz system with 4 GB RAM running Windows 7 32 Bit with R (v3.1.1)
-
+  
 Source (Supplement data sets 1,2,3): BMC Bioinformatics 2015, 16:118 doi:10.1186/s12859-015-0562-8 http://www.biomedcentral.com/1471-2105/16/118
+
 ----
