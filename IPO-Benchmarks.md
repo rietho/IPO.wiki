@@ -21,5 +21,5 @@ Source (Supplement data sets 1,2,3): BMC Bioinformatics 2015, 16:118 doi:10.1186
 **Considerations for parallel processing**
 
 Under Windows each newly spawned process or parallel thread will invoke an rscript.exe slave that consumes
-around 500k memory, hence running 32 threads will require (32x0.5 GByte) or 16 Gbyte RAM total. The efficiency is quite high with 82% , assuming no read/write overhead. 
+around 500 Mbytes memory, hence running 32 threads will require (32x0.5 GByte) or 16 Gbyte RAM total. The efficiency is quite high with 82% , assuming no read/write overhead. 
 
