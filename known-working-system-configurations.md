@@ -8,7 +8,7 @@ The following configurations are tested and should work. If only one bit-version
 **Windows 7:**
 * R 3.1.2 (32bit/64bit), Rtools32.exe, latest IPO
 * R 3.2.1 (32bit/64bit), Rtools33.exe, latest IPO
-
+* R 3.2.2 (32bit), Rtools33.exe, latest IPO
 
 **Linux:**
 * R 3.1.2 (64bit)
