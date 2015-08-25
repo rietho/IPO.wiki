@@ -21,5 +21,4 @@ Source (Supplement data sets 1,2,3): BMC Bioinformatics 2015, 16:118 doi:10.1186
 **Considerations for parallel processing**
 
 Under Windows each newly spawned process or parallel thread will invoke an rscript.exe slave that consumes
-around 500 Mbytes memory, hence running 32 threads will require (32x0.5 GByte) or 16 Gbyte RAM total. The parallel efficiency for parts of IPO is quite high with 82%, assuming no read/write overhead. However not all processes within IPO are fully parallelized, see the table above.
-
+around 500 Mbytes memory, hence running 32 threads will require (32x0.5 GByte) or 16 Gbyte RAM total. The parallel efficiency for parts of IPO is quite high with 82%, assuming no read/write overhead. However not all processes within IPO are fully parallelized, the grouping and retention time correction can not be calculated in parallel by XCMS at the moment, see the table above.
