@@ -24,7 +24,8 @@ Under Windows each newly spawned process or parallel thread will invoke an rscri
 around 500 Mbytes memory, hence running 32 threads will require (32x0.5 GByte) or 16 Gbyte RAM total. The parallel efficiency for parts of IPO is quite high with 82%, assuming no read/write overhead. However not all processes within IPO are fully parallelized, the grouping and retention time correction can not be calculated in parallel by XCMS at the moment, see the table above.
 
 ----
-**Three example scripts for benchmarking IPO**
+**Three example scripts for benchmarking IPO**  
+
 Metabolite Fingerprinting Set
 ````
 ### ***********************************************************************
