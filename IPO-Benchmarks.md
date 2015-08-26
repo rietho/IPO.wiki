@@ -25,6 +25,7 @@ around 500 Mbytes memory, hence running 32 threads will require (32x0.5 GByte) o
 
 ----
 **Three example scripts for benchmarking IPO**
+Metabolite Fingerprinting Set
 ````
 ### ***********************************************************************
 ### IPO Metabolite Fingerprint Set 1
@@ -80,6 +81,136 @@ system.time(myIPOSet1())
 
 ### user     system  elapsed  (CPU=12)
 ### 2789.74  1275.15 17058.63 (4h:44min) 
+### ***********************************************************************
+### function finished
+### ***********************************************************************
+````
+Lipidomics Set
+````
+### ***********************************************************************
+### IPO Lipidomics Set
+### URL: https://github.com/glibiseller/IPO/
+### Design of experiment for LC/MS and GC/MS Data Alignement using XCMS
+### 
+### ***********************************************************************
+
+### ***********************************************************************
+### The script assumes IPO and xcms are installed. 
+### Copy this file into commandline or open via "Open script" 
+### Set 2 variables in +++ section and run have fun
+### Example Script: Tobias Kind fiehnlab.ucdavis.edu 2015
+### ***********************************************************************
+
+myIPOSet2 <- function () {
+    
+    ### +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+    ### These are the 2 variables myDir and mySlaves you have to set 
+    ### for your own datafiles anything else runs automatically
+    ### Set your working directory under Windows, where your mzXML files are stored
+    ### Important: use "/" not "\" 
+    
+    ### download dataset and unpack dataset into myDir
+    ### from (https://health.joanneum.at/IPO/LipidomicsTrainingSet.zip)
+    myDir = "Z:/Lipidomics"
+    ### use 32 CPUs (or threads or parallel instances)
+    mySlaves = 32
+    ### +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+    
+    ### change working directory to your files, see +++ section
+    setwd(myDir)
+    
+    ### get working directory
+    (WD <- getwd())
+
+    ### load the IPO package
+    library(IPO)
+
+    ### run IPO 
+    ### getDefaultXcmsSetStartingParams("centWave") or "matchedFilter"
+    ppParams <- getDefaultXcmsSetStartingParams()
+    ppResult <- optimizeXcmsSet(params=ppParams, nSlaves=mySlaves)
+    rgResult <- optimizeRetGroup(xset=ppResult$best_settings$xset, nSlaves=mySlaves, subdir=myDir)
+    ppResult$best_settings$parameters
+    rgResult$best_settings
+    
+    ### create a script which you can use to process your raw data 
+    ###  writeRScript(ppResult$best_settings$parameters, rgResult$best_settings, nSlaves=1)
+    
+    ### output were done!
+    print("Finished. Thank you for using IPO.")
+}
+
+### gives CPU, system, TOTAL time in seconds
+system.time(myIPOSet2())
+
+ 
+### [1] "Finished. Thank you for using IPO."
+###    user   system  elapsed 
+### 4577.88   2253.56 16310.44 
+### 1h:16 min 37 min  4h:32 min
+
+### ***********************************************************************
+### function finished
+### ***********************************************************************
+````
+Central Carbon Metabolism Set
+
+````
+### ***********************************************************************
+### IPO Central Metabolism Set
+### URL: https://github.com/glibiseller/IPO/
+### Design of experiment for LC/MS and GC/MS Data Alignement using XCMS
+### ***********************************************************************
+
+### ***********************************************************************
+### The script assumes IPO and xcms are installed. 
+### Copy this file into commandline or open via "Open script" 
+### Set 2 variables in +++ section and run have fun
+### Example Script: Tobias Kind fiehnlab.ucdavis.edu 2015
+### ***********************************************************************
+
+myIPOSet3 <- function () {
+    
+    ### +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+    ### These are the 2 variables you have to set for your own datafiles anything else runs automatically
+    ### Set your working directory under Windows, where your netCDF files are stored
+    ### Important: use "/" not "\" 
+    
+    ### dataset from https://health.joanneum.at/IPO/CentralCarbonMetabolismTrainingSet.zip
+    myDir = "Z:/CentralMetabolism"
+    ### use 32 CPUs (or threads or parallel instances)
+    mySlaves = 32
+    ### +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+    
+    ### change working directory to your files, see +++ section
+    setwd(myDir)
+    
+    ### get working directory
+    (WD <- getwd())
+
+    ### load the IPO package
+    library(IPO)
+
+    ### run IPO 
+    ppParams <- getDefaultXcmsSetStartingParams()
+    ppResult <- optimizeXcmsSet(params=ppParams, nSlaves=mySlaves)
+    rgResult <- optimizeRetGroup(xset=ppResult$best_settings$xset, nSlaves=mySlaves, subdir=myDir)
+    ppResult$best_settings$parameters
+    rgResult$best_settings
+    
+    ### create a script which you can use to process your raw data (uncomment once needed)
+    ### writeRScript(resultPeakpicking$best_settings$parameters, resultRetcorGroup$best_settings, nSlaves=4)
+    
+    ### output were done!
+    print("Finished. Thank you for using IPO.")
+}
+
+### gives CPU, system, TOTAL time in seconds 
+system.time(myIPOSet3())
+
+### user     system  elapsed  (CPU=32)
+### 1078.82  723.07  4344.89  (1h:12min)
+ 
 ### ***********************************************************************
 ### function finished
 ### ***********************************************************************
